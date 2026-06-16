@@ -140,7 +140,7 @@ export function HalftoneSVG({
   }, [pattern, width, height, cell, maxR, jitter, threshold]);
 
   return (
-    <svg viewBox={`0 0 ${width} ${height}`} width="100%" height="100%" style={{ display: 'block' }}>
+    <svg viewBox={`0 0 ${width} ${height}`} width="100%" height="100%" style={{ display: 'block', height: '220px' }}>
       {dots.map((d, i) => (
         <circle key={i} cx={d.x} cy={d.y} r={d.r} fill={color} />
       ))}

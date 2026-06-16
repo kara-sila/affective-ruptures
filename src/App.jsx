@@ -37,18 +37,6 @@ function Hero() {
       <div className="hero-canvas">
         <DotField gap={26} baseR={1.15} maxLen={15} radius={250} />
       </div>
-      <div className="hero-meta-top">
-        <div>
-          <span className="kicker">A Project Dossier</span>
-        </div>
-        <div className="hero-meta-right">
-          <span>Sıla Kara</span>
-          <span className="dot-sep">·</span>
-          <span>MDEF 2025—26</span>
-          <span className="dot-sep">·</span>
-          <span>Barcelona</span>
-        </div>
-      </div>
       <div className="hero-title-wrap">
         <h1 className="hero-title">
           <span className="line">Affective</span>
@@ -61,7 +49,6 @@ function Hero() {
         </p>
       </div>
       <div className="hero-meta-bottom">
-        <span>Move your cursor</span>
         <span className="hero-arrow">↓</span>
       </div>
     </section>
@@ -107,34 +94,31 @@ function Argument() {
 function Manifesto() {
   return (
     <section className="section manifesto" id="manifesto" data-screen-label="manifesto">
+      <div className="manifesto-field" aria-hidden="true">
+        <DotField gap={24} baseR={1.1} maxLen={14} radius={220} />
+      </div>
       <div className="section-head">
         <span className="num">02</span>
         <span className="lbl">A Manifesto for Joy as Disobedience</span>
       </div>
       <div className="manifesto-inner">
-        <h2 className="manifesto-headline">
-          Joy is <span className="strike">not</span> supposed <br className="brk" />
-          to be a reward.
-        </h2>
-        <div className="manifesto-block">
+        <div className="manifesto-text">
+          <p>Joy is <span className="strike">not</span> supposed to be a reward.</p>
           <p>
-            It is not what happens after you finish, after you comply, after you make yourself small enough to fit.
+            It is not what happens after you finish, after you comply, after you
+            make yourself small enough to fit.
           </p>
-          <p>Joy is not the feeling you are permitted to have in designated spaces at designated times.</p>
+          <p>
+            Joy is not the feeling you are permitted to have in designated spaces
+            at designated times.
+          </p>
           <p>Joy is not content. Joy is not productivity. Joy is not your weekend.</p>
-        </div>
-
-        <h3 className="manifesto-sub">
-          Joy is a <em>political act</em> in a world which limits bodies to fit in.
-        </h3>
-        <div className="manifesto-block">
+          <p>
+            Joy is a <em>political act</em> in a world which limits bodies to fit in.
+          </p>
           <p>That is why joy is managed, scheduled, monetised, and surveilled.</p>
           <p>That is why you feel ashamed when it arrives uninvited.</p>
           <p>That is why your body tightens in public space before it has even done anything wrong.</p>
-        </div>
-
-        <div className="manifesto-art">
-          <HalftoneSVG pattern="sound" width={520} height={260} cell={10} maxR={4} color="#C9C7FA" />
         </div>
       </div>
     </section>
@@ -342,11 +326,11 @@ function Distinction() {
             <li>Produces uncertainty, not understanding</li>
           </ul>
         </div>
-        <div className="dist-col joy">
+        <div className="dist-col joy" style={{ backgroundColor: 'rgba(14, 11, 164, 0.24)' }}>
           <span className="dist-label">Joy</span>
           <p className="dist-def">
-            What <em>can</em> happen — in the body producing the behaviour, in the body witnessing it — when rupture
-            creates a moment of genuine presence.
+            What <em style={{ color: 'rgb(115, 110, 234)' }}>can</em> happen; in the body producing the behaviour,
+            in the body witnessing it when rupture creates a moment of genuine presence.
           </p>
           <ul>
             <li>The possibility, never the guarantee</li>
@@ -384,10 +368,10 @@ function Closing() {
         <span className="closing-kicker">Closing</span>
         <h2 className="closing-h">
           Joy not as an outcome <br />
-          to be designed — but as a <em>political capacity</em> <br />
-          to be reclaimed.
+          to be designed but as a <em>political capacity</em> <br />
+          to be reclaimed
         </h2>
-        <p className="closing-sub">Collectively. Bodily. In public.</p>
+        <p className="closing-sub">collectively, bodily and in public.</p>
       </div>
     </section>
   );

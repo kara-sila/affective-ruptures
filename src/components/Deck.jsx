@@ -132,7 +132,7 @@ export default function Deck() {
           <article className="cat" key={cat.name}>
             <div className="cat-top">
               <span className="cat-name">{cat.name}</span>
-              <span className="cat-count">{String(cat.count).padStart(2, '0')}</span>
+              <span className="cat-count" style={{ opacity: 0 }}>{String(cat.count).padStart(2, '0')}</span>
             </div>
             <p className="cat-desc">{cat.desc}</p>
             <ul className={`cat-items ${cat.quote ? 'q' : ''}`}>
@@ -158,7 +158,7 @@ export default function Deck() {
       </div>
 
       <blockquote className="deck-coda">
-        Before each score, pause. Notice where your body is right now — tension, weight, breath. <em>Then begin.</em>
+        Before each score, pause. Notice where your body is right now; tension, weight, breath. <em>Then begin.</em>
       </blockquote>
     </section>
   );
