@@ -33,13 +33,13 @@ const CATEGORIES = [
   {
     name: 'Mapping',
     count: 4,
-    desc: 'Mark where, when, and how the ruptures moved — in your own notation, with no instructions on symbols.',
+    desc: 'Mark where, when, and how the ruptures moved, in your own notation, with no instructions on symbols.',
     items: ['Body map', 'Space map', 'Timeline', 'Before / After'],
   },
   {
     name: 'Reflection Prompts',
     count: 6,
-    desc: 'One question per card, used after the session — written, spoken, or sat with in silence.',
+    desc: 'One question per card, used after the session, written, spoken, or sat with in silence.',
     items: ['“What did your body do that you did not decide?”'],
     quote: true,
   },
@@ -60,7 +60,7 @@ const PHASES = [
   {
     n: '02',
     title: 'Locate',
-    body: 'Take a Mapping card. Where did a rupture arrive during the score? Mark it — in your own notation, no instructions on how.',
+    body: 'Take a Mapping card. Where did a rupture arrive during the score? Mark it; in your own notation, no instructions on how.',
   },
   {
     n: '03',
@@ -70,7 +70,7 @@ const PHASES = [
   {
     n: '04',
     title: 'Define',
-    body: 'Look at the five Rupture Types. Which one arrived today? Tell the group one sentence — not what you thought, what you felt.',
+    body: 'Look at the five Rupture Types. Which one arrived today? Tell the group one sentence, not what you thought, what you felt.',
   },
 ];
 
@@ -115,7 +115,7 @@ export default function Deck() {
           <em>collective</em> practice.
         </h2>
         <p className="lede">
-          The ruptures do not stay private. This is a set of cards for moving, marking, and reflecting together —
+          The ruptures do not stay private. This is a set of cards for moving, marking, and reflecting together,
           somatic scores and prompts that ask a group to attend to its own bodies in shared space.
         </p>
       </div>

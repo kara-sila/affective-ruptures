@@ -74,7 +74,7 @@ function Argument() {
             appropriate presence.
           </p>
           <p>
-            Within this system, joy that is unproductive, unscripted, and collective becomes a form of disobedience —{' '}
+            Within this system, joy that is unproductive, unscripted, and collective becomes a form of disobedience,{' '}
             <em>not because joy is inherently radical</em>, but because the conditions that make joy impossible are the
             same conditions that make compliance possible.
           </p>
@@ -130,7 +130,7 @@ const RUPTURES = [
     n: '01',
     title: 'Warmth',
     pattern: 'warmth',
-    body: 'Heat rising at the sternum, the chest, the face. The body softens before it decides to — a signal of safety, care, and proximity, arriving uninvited.',
+    body: 'Heat rising at the sternum, the chest, the face. The body softens before it decides to, a signal of safety, care, and proximity, arriving uninvited.',
   },
   {
     n: '02',
@@ -142,19 +142,19 @@ const RUPTURES = [
     n: '03',
     title: 'Shame',
     pattern: 'eye',
-    body: 'The flush of being seen. It arrives at the very threshold of joy and says: not here, not like that, not you. Not the enemy — the compass. It marks where a norm lives.',
+    body: 'The flush of being seen. It arrives at the very threshold of joy and says: not here, not like that, not you. Not the enemy, the compass. It marks where a norm lives.',
   },
   {
     n: '04',
     title: 'Sweat',
     pattern: 'sweat',
-    body: 'The involuntary response. Dampness as honesty — the proof of effort, exposure, aliveness. The body betraying its own composure.',
+    body: 'The involuntary response. Dampness as honesty, the proof of effort, exposure, aliveness. The body betraying its own composure.',
   },
   {
     n: '05',
     title: 'Contraction',
     pattern: 'contraction',
-    body: 'The tightening, the pulling inward, the bracing — the body making itself small to fit. To stay with it is to ask: what is it protecting, and whose protection is this?',
+    body: 'The tightening, the pulling inward, the bracing, the body making itself small to fit. To stay with it is to ask: what is it protecting, and whose protection is this?',
   },
 ];
 
@@ -206,7 +206,7 @@ function Ruptures() {
         <p className="lede">
           I have been generating sensations through sensory wearables to create ruptures. Throughout the practice, these
           ruptures presented themselves in five recurring ways. Triggered by an external object, they produced something
-          deeply personal and internal — vulnerable, and essential in a world that tells us to be efficient and
+          deeply personal and internal, vulnerable, and essential in a world that tells us to be efficient and
           productive before we are allowed to feel joy.
         </p>
         <p className="caption">Tap a rupture to open it.</p>
@@ -218,7 +218,7 @@ function Ruptures() {
       </div>
       <blockquote className="invite">
         I invite you to find your ruptures. <br />
-        I invite you to feel uncomfortable, and ashamed —
+        I invite you to feel uncomfortable, and ashamed
         <em> to open space for joy to come.</em>
       </blockquote>
     </section>
@@ -230,7 +230,7 @@ const CREATES = [
   'A body moving without permission or purpose.',
   'Rupturing everyday movement.',
   "The moment a stranger's rhythm synchronises with yours without either of you deciding.",
-  'Surprise — the body encountering something it did not anticipate.',
+  'Surprise, the body encountering something it did not anticipate.',
   'Warmth, literal and relational. The heat of another body nearby.',
   'The dissolution of self-consciousness, even briefly.',
   'Feeling your own heartbeat, and how it changes with your movement.',
@@ -246,7 +246,7 @@ const CORRUPTS = [
   'Efficiency. The idea that you should always be productive.',
   'The logic that turns a walk into a commute, a gathering into a meeting, a touch into a transaction.',
   'Judging yourself.',
-  'The algorithm that shows you joy happening elsewhere, so you watch instead of feel — and the monetisation behind it.',
+  'The algorithm that shows you joy happening elsewhere, so you watch instead of feel, and the monetisation behind it.',
 ];
 
 function Contrast() {
@@ -343,7 +343,7 @@ function Distinction() {
       </div>
       <p className="dist-coda">
         A body standing still in the middle of a corridor is bizarre. The person who stops to watch it, and feels
-        something shift —<em> that is where joy might begin.</em>
+        something shift, <em>that is where joy might begin.</em>
       </p>
     </section>
   );
@@ -388,7 +388,7 @@ function Footer() {
         <div>
           <span className="foot-label">Programme</span>
           <p>
-            MDEF 2025—26
+            MDEF 2025-26
             <br />
             IAAC / Elisava, Barcelona
           </p>

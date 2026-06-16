@@ -632,7 +632,7 @@ html {
 }
 
 .contrast-toggle button.on {
-  background: var(--blue);
+  background: #5350bc;
   color: #fff;
 }
 
